@@ -1,0 +1,10 @@
+<svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Revenue Leak Audit: bars with a falling trend, drawn in the style of list_icon.svg -->
+<path d="M2.125 22.375H21.875" stroke="#C763F5" stroke-width="1.25"/>
+<rect x="3.625" y="9.625" width="3.75" height="12.75" stroke="#C763F5" stroke-width="1.25"/>
+<rect x="10.125" y="13.625" width="3.75" height="8.75" stroke="#C763F5" stroke-width="1.25"/>
+<rect x="16.625" y="17.625" width="3.75" height="4.75" stroke="#C763F5" stroke-width="1.25"/>
+<path d="M5.5 4.5L12 8.5L18.5 12.5" stroke="#C062F2" stroke-width="1.25"/>
+<circle cx="5.5" cy="4.5" r="2.375" fill="white" stroke="#BF62F1" stroke-width="1.25"/>
+<circle cx="18.5" cy="12.5" r="2.375" fill="white" stroke="#BF62F1" stroke-width="1.25"/>
+</svg>

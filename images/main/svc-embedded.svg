@@ -1,0 +1,8 @@
+<svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Embedded engineers: two people joining a team, drawn in the style of list_icon.svg -->
+<circle cx="8" cy="7.5" r="3.375" stroke="#C763F5" stroke-width="1.25"/>
+<path d="M1.625 21.375C1.625 17.5 4.5 14.625 8 14.625C11.5 14.625 14.375 17.5 14.375 21.375" stroke="#C763F5" stroke-width="1.25"/>
+<circle cx="17" cy="9" r="2.625" stroke="#C062F2" stroke-width="1.25"/>
+<path d="M15.5 15C16 14.75 16.5 14.625 17 14.625C19.9 14.625 22.375 17.1 22.375 21.375" stroke="#C062F2" stroke-width="1.25"/>
+<circle cx="21" cy="3.5" r="2.375" fill="white" stroke="#BF62F1" stroke-width="1.25"/>
+</svg>

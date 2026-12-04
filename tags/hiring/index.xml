@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hiring on HuSig</title>
+		<link>https://husig.ai/tags/hiring/</link>
+		<description>Recent content in Hiring on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 13 May 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/hiring/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Before you hire a data person, answer these five questions</title>
+				<link>https://husig.ai/posts/before-you-hire-a-data-person/</link>
+				<pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/before-you-hire-a-data-person/</guid>
+				<description>&lt;p&gt;The first data hire often goes wrong for a simple reason: nobody could say what the person was for. They arrive, find the data scattered across tools, spend months building pipes, and leave before anyone sees a result.&lt;/p&gt;&#xA;&lt;p&gt;Answer these five questions before you write the job post.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-what-decision-will-this-person-change&#34;&gt;1. What decision will this person change?&lt;/h2&gt;&#xA;&lt;p&gt;Not &amp;ldquo;use our data better&amp;rdquo;. A decision: which channel gets next month&amp;rsquo;s budget, which customers get a call, which product to stop selling. If you cannot name one, the role is not ready.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

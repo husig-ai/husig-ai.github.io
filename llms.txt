@@ -1,0 +1,36 @@
+# HuSig
+
+> HuSig (Human Signal Pvt. Ltd.) is an agentic AI, data and software engineering company in Kathmandu, Nepal, working with teams in the US and Europe. Software does the volume; a person checks every number, label and release before a client sees it.
+
+## Services
+- [Revenue Leak Audit](https://husig.ai/audit/): Five days on your own data. The biggest problems costing you money, sized in dollars, with the rows behind every number. Fixed fee. (For founders).
+- [Annotation and RLHF teams](https://husig.ai/annotation/): Training, preference and evaluation data from a managed team with one lead. A second reviewer checks every item. (For AI teams).
+- [Custom AI and SaaS](https://husig.ai/build/): AI products and SaaS from first version to production, vibe-coded prototypes made production-ready, and AI across your software lifecycle. (For product teams).
+- [Embedded engineers](https://husig.ai/embedded/): Data, AI and product engineers who join your team: your repo, your standups, month to month. (For data teams).
+
+## Products
+- [Closr](https://husig.ai/products/closr/): a lead and follow-up assistant for real estate agents; the agent approves every send. Early access. Hosted in Europe, on AWS in London (UK).
+- [HuSig Leads](https://husig.ai/products/husig-leads/): the lead CRM HuSig runs its own pipeline on.
+
+## Work
+- [TixFix](https://husig.ai/work/tixfix/): HuSig worked as part of the team at a US ticketing company: a newsletter program, a referral tracker, an AI lead-generation tool, dashboards and features in the core product.
+- [Drivra](https://husig.ai/work/drivra/): HuSig built and runs the engine behind a drive-to-own mobility platform in Nepal.
+
+## Industries
+- [ML training and AI labs](https://husig.ai/industries/ml-training/): Training, preference and evaluation data for model teams, from a managed team with one lead.
+- [Automotive and mobility](https://husig.ai/industries/automotive/): Perception data for ADAS and autonomy, and the data and software behind vehicles, fleets and mobility platforms.
+- [Events and ticketing](https://husig.ai/industries/events-ticketing/): Organizer and ticket-buyer funnels: email, referrals, repeat purchase.
+- [Real estate](https://husig.ai/industries/real-estate/): Lead response and follow-up for agents and brokerages.
+- [Fintech](https://husig.ai/industries/fintech/): Privacy-safe test data, onboarding funnels, and AI features a regulator can follow.
+- [EdTech](https://husig.ai/industries/edtech/): Expert-written solutions and evaluation for AI tutors, and learning products checked by a person.
+
+## Company
+- [About](https://husig.ai/about/): who we are, what we believe, working with a team in Kathmandu (UTC+5:45).
+- [Trust](https://husig.ai/trust/): NDA before data, read-only access where possible, deletion confirmed in writing.
+- [Compare the options](https://husig.ai/compare/): HuSig, a new hire, a freelancer or an agency.
+- Contact: contact@husig.ai. Book a call: https://husig.ai/book/
+
+## Optional
+- [Full text for language models](https://husig.ai/llms-full.txt)
+- [Blog](https://husig.ai/posts/): field notes and research.
+- [Glossary](https://husig.ai/glossary/)

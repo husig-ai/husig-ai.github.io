@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Saas on HuSig</title>
+		<link>https://husig.ai/tags/saas/</link>
+		<description>Recent content in Saas on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 19 Aug 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/saas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Building a SaaS product with AI coding tools: what still needs engineers</title>
+				<link>https://husig.ai/posts/building-saas-with-ai-tools/</link>
+				<pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/building-saas-with-ai-tools/</guid>
+				<description>&lt;p&gt;A founder can now go from an idea to a working SaaS demo in a week with AI coding tools. That is real, and it changes what a first version costs. What has not changed is what happens when the demo meets paying customers, real data and an attacker.&lt;/p&gt;&#xA;&lt;p&gt;These are the parts that still need engineering judgment. We check them on every product we build, including our own.&lt;/p&gt;&#xA;&lt;h2 id=&#34;authentication-and-access&#34;&gt;Authentication and access&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Who can see which data? Generated code often checks that a user is logged in, and forgets to check that the record belongs to them.&lt;/li&gt;&#xA;&lt;li&gt;Roles and permissions should be tested, not assumed.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;secrets&#34;&gt;Secrets&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;API keys end up in the frontend, in mobile app bundles and in git history. Each one needs to be found, moved to the server and rotated.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;personal-data&#34;&gt;Personal data&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;List every field sent to a third party, including the language model. Remove what the task does not need.&lt;/li&gt;&#xA;&lt;li&gt;Know where your data is hosted, and be able to say so to a customer who asks.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;payments-and-money&#34;&gt;Payments and money&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Webhooks retried twice, refunds issued twice, prices rounded differently in two places. Money code needs tests written from the rules, not from the code.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;tests-and-deploys&#34;&gt;Tests and deploys&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;A product that ships without tests ships without a way to change it safely. Start with tests for the flows customers pay for.&lt;/li&gt;&#xA;&lt;li&gt;Deploys should be repeatable by someone other than the person who set them up.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;costs&#34;&gt;Costs&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Hosting and model costs that are invisible at ten users can dominate at a thousand. Measure cost per active customer early.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;operations&#34;&gt;Operations&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Logs you can search, alerts that reach a person, and a way to roll back.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;the-order-we-would-do-it-in&#34;&gt;The order we would do it in&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Secrets and access, before anything else.&lt;/li&gt;&#xA;&lt;li&gt;Personal data and where it lives.&lt;/li&gt;&#xA;&lt;li&gt;Tests for the paid flows, then money code.&lt;/li&gt;&#xA;&lt;li&gt;Deploys, logs and alerts.&lt;/li&gt;&#xA;&lt;li&gt;Cost per customer.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Building fast with AI tools is a good way to start a SaaS product. The list above is how it survives its first year. It is what we cover when we &lt;a href=&#34;https://husig.ai/build/#saas&#34;&gt;build SaaS products&lt;/a&gt; and in taking &lt;a href=&#34;https://husig.ai/build/#poc-to-production&#34;&gt;a vibe-coded POC to production&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

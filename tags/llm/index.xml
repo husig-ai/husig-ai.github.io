@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Llm on HuSig</title>
+		<link>https://husig.ai/tags/llm/</link>
+		<description>Recent content in Llm on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/llm/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>RLHF data: what good looks like</title>
+				<link>https://husig.ai/posts/rlhf-data-what-good-looks-like/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/rlhf-data-what-good-looks-like/</guid>
+				<description>&lt;p&gt;Reinforcement learning from human feedback (RLHF) teaches a model what people consider a good answer. The model produces two or more answers, a person says which is better, and the model is trained toward the preferred one. The idea is simple. The data is where it goes right or wrong.&lt;/p&gt;&#xA;&lt;p&gt;This is what we look for in RLHF and evaluation data, and how we try to produce it.&lt;/p&gt;&#xA;&lt;h2 id=&#34;a-preference-without-a-reason-is-half-a-label&#34;&gt;A preference without a reason is half a label&lt;/h2&gt;&#xA;&lt;p&gt;A ranking says &lt;em&gt;which&lt;/em&gt; answer is better. It does not say &lt;em&gt;why&lt;/em&gt;. Without the why:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evaluate your RAG system before your customers do</title>
+				<link>https://husig.ai/posts/evaluating-rag-before-customers-do/</link>
+				<pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/evaluating-rag-before-customers-do/</guid>
+				<description>&lt;p&gt;Retrieval-augmented generation (RAG) is the usual way to make a language model answer from your own documents: find the relevant passages, give them to the model, ask it to answer from them. It demos well. Then customers ask questions nobody tried, and it answers confidently and wrongly.&lt;/p&gt;&#xA;&lt;p&gt;The fix is not a better model. It is a test set, built before launch and rerun on every change.&lt;/p&gt;&#xA;&lt;h2 id=&#34;build-the-test-set-from-real-questions&#34;&gt;Build the test set from real questions&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Collect real questions: support tickets, sales emails, search logs. Not questions the team invents.&lt;/li&gt;&#xA;&lt;li&gt;For each, write the correct answer and mark which document and passage it comes from.&lt;/li&gt;&#xA;&lt;li&gt;Include questions the documents cannot answer. The right answer is &amp;ldquo;I don&amp;rsquo;t know&amp;rdquo;.&lt;/li&gt;&#xA;&lt;li&gt;Start small. A few dozen well-chosen questions find most problems.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;measure-the-two-halves-separately&#34;&gt;Measure the two halves separately&lt;/h2&gt;&#xA;&lt;p&gt;A RAG system can fail in two places, and you need to know which.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

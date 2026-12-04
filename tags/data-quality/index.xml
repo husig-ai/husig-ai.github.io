@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Data-Quality on HuSig</title>
+		<link>https://husig.ai/tags/data-quality/</link>
+		<description>Recent content in Data-Quality on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/data-quality/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Writing annotation guidelines that hold up</title>
+				<link>https://husig.ai/posts/annotation-guidelines-that-hold-up/</link>
+				<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/annotation-guidelines-that-hold-up/</guid>
+				<description>&lt;p&gt;When two careful people give the same item different labels, the usual cause is not carelessness. It is a guideline that allowed both answers. Fix the guideline and the labels follow.&lt;/p&gt;&#xA;&lt;p&gt;These are the habits we use to write guidelines that a whole team applies the same way.&lt;/p&gt;&#xA;&lt;h2 id=&#34;start-from-the-model-not-the-labels&#34;&gt;Start from the model, not the labels&lt;/h2&gt;&#xA;&lt;p&gt;Before listing labels, write one sentence on what the model will learn and what a wrong label costs. &amp;ldquo;The model routes support messages; a missed refund threat costs a chargeback&amp;rdquo; tells the annotator which mistakes matter most, and settles many edge cases before they are written down.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

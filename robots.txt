@@ -1,0 +1,34 @@
+# Search engines and AI assistants are welcome to read and cite this site.
+User-agent: *
+Disallow: /preview/
+Disallow: /book/thanks/
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://husig.ai/sitemap.xml
+# A plain-text summary for language models: https://husig.ai/llms.txt

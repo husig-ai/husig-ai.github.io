@@ -1,0 +1,72 @@
+# HuSig: full summary for language models
+
+HuSig (Human Signal Pvt. Ltd.) is an agentic AI, data and software engineering company in Kathmandu, Nepal, working with teams in the US and Europe. Its promise: every result checked by a person. Software does the volume; a person checks every number, label and release before a client sees it. Contact: contact@husig.ai. Site: https://husig.ai/
+
+## Revenue Leak Audit (https://husig.ai/audit/)
+Five days on your own data. The biggest problems costing you money, sized in dollars, with the rows behind every number. Fixed fee.
+For founders.
+In 5 working days we use your own data to find the problems costing you the most, size each in dollars, and show the evidence rows. Fixed fee.
+
+## Annotation and RLHF teams (https://husig.ai/annotation/)
+Training, preference and evaluation data from a managed team with one lead. A second reviewer checks every item.
+For AI teams.
+Training data labeled to your guidelines, human feedback that teaches a model what good looks like, and a dedicated team that runs it for you. Every item is checked by a second reviewer before it reaches you.
+
+## Custom AI and SaaS (https://husig.ai/build/)
+AI products and SaaS from first version to production, vibe-coded prototypes made production-ready, and AI across your software lifecycle.
+For product teams.
+We build AI products and the software around them, from the first version to running it in production. We help your own engineers build with AI safely, and keep your product current as AI moves.
+
+## Embedded engineers (https://husig.ai/embedded/)
+Data, AI and product engineers who join your team: your repo, your standups, month to month.
+For data teams.
+Engineers who join your team, in your repo and your standups, for as long as you need them. For data teams with more work than people, and product teams adding AI.
+
+## How engagements work
+- In 5 working days we use your own data to find the problems costing you the most, size each in dollars, and show the rows behind every number.
+- Audit price: A fixed fee, agreed before we start and paid before day 1. We quote it on the first call.
+- Audit credit: If you sign a retainer within 30 days of the readout, the full audit fee is credited against the first invoice.
+- Sprint: We ship one thing at a fixed scope and fee, named by what it ships: an agent, a data pipeline, an MCP connection, or an AI-built prototype made production-ready. Weekly demo, one named result, you own the code. Ends after 4 weeks. Continue to a retainer only if the result is worth it.
+- Retainer: We own one data problem for you: we watch the metric weekly, fix what breaks, and report what moved and why. Weekly demo, monthly report, you own the code. Leave with 30 days notice.
+- Embedded engineers: One or more of our engineers join your team: data, AI or product engineering. They work in your codebase, your tools and your rituals, report to your lead, and leave the work documented when they go. Month to month. Leave with 30 days notice.
+- Annotation pilot: A first batch at a fixed fee, agreed before we start: guidelines written with you, the batch labeled and reviewed, and a quality report. You judge the quality before you commit to a team.
+
+## Capabilities
+- Data annotation (Published): Labeled text, images, audio, video and 3D point clouds, written to your guidelines and checked by a second reviewer before delivery.
+- RLHF and evaluation data (New offer): Preference rankings, written demonstrations, rubric grading and red-team prompts that teach a model what a good answer looks like.
+- Expert reasoning data (New offer): Step-by-step solutions and reviews from subject experts, such as competition-level mathematics, structured to your schema.
+- Concierge teams (New offer): A dedicated annotation or RLHF team with one lead as your single contact: we hire, train, review and report, and scale the team up or down with your roadmap.
+- Embedded engineers (Built and used by us): Data, AI and product engineers who join your team: your repo, your stack, your standups, month to month.
+- SaaS development (Built and used by us): Product and platform builds, from the first version to running them in production.
+- AI agents (Built and used by us): Agents that find signals, score them, draft the first reply and hand the decision to a person.
+- MCP servers and tools (New offer): Make your data and internal tools callable by Claude and other agents, with the access rules you set.
+- Language-model systems (Prototype): Systems that read messy text: documents, calls and messages, with retrieval, evaluation and a person checking the output.
+- Prompt design (Built and used by us): Prompts and instructions that make a language model do one job reliably, tested against real examples before they ship.
+- AI SDLC: coding agents for your team (New offer): Set up Claude Code and similar tools safely in your engineering workflow: access, review rules, tests, and what the agent may touch.
+- Fine-tuning and evaluation (New offer): Test whether a model does your task well, then tune or prompt it until it does, with a test set you can rerun.
+- Vibe-coded POC to production-ready (New offer): You built a proof of concept fast with AI tools. We make it production-ready: security, tests, hosting, data handling, monitoring and costs, keeping what works and rebuilding what will not hold.
+- Catch up with AI breakthroughs (New offer): When something changes what is possible or what is safe, we work out what it means for your product and make the change in tested steps. Example: moving off RSA and elliptic-curve keys to the NIST post-quantum standards.
+- Compliance and call review (Prototype): Transcribe calls and review them against your rules, with a person checking every flag.
+- Regional compliance (New offer): Map where personal data flows and build the controls the rules ask for where you sell, such as GDPR in Europe and state privacy laws in the US. We do the engineering; your lawyer gives the legal advice.
+- Privacy and AI governance (Prototype): Privacy-safe data and a way of working you can audit: NDA before data, read-only access, deletion in writing, a person approves anything sent.
+- Training for your team (New offer): Hands-on sessions on using agents and language models safely in your own work.
+- Research (Published): Technical write-ups of methods we use, from optimal transport to vision models and LiDAR annotation.
+
+## Platforms and tools HuSig works in (tools, not partnerships)
+- Models: Claude, OpenAI, Gemini, Mistral, Llama, Hugging Face, DeepSeek, Ollama, vLLM, OpenRouter
+- LLM apps and agents: LangChain, LangGraph, CrewAI, n8n, MCP, Qdrant, pgvector, FastAPI, Bedrock
+- Data: Snowflake, Databricks, dbt, Spark, Airflow, PostgreSQL, MongoDB, Supabase
+- ML and annotation: Python, PyTorch, Labelbox
+- Apps, cloud and delivery: Flutter, AWS, Google Cloud, Docker, Kubernetes, GitHub Actions
+
+## Questions
+- Can you take a prototype we built with AI tools to production? Yes. We keep what works, fix access, secrets, personal data, tests, deploys and costs, and leave you with code your next engineer can run. How it works.
+- AI changes every month. Can you help us keep up? Yes. When something changes what is possible or what is safe, we work out what it means for your product and make the change in tested steps. One example now: the NSA, Amazon and Google are urging a swift move to post-quantum encryption, and we help teams move off RSA. How we help you catch up.
+- Fixed price or time and materials? The audit, the annotation pilot and sprints have a fixed scope and fee agreed in writing. Embedded engineers and ongoing work are monthly, with 30 days notice.
+- We already have a data team. Do we still need you? Often yes: we work alongside it, in your repo and your rituals, on the work your team has no time for.
+- Who owns the work? You do, from day one: the code, the data and the reports.
+- Where is your team, and how do time zones work? In Kathmandu, working with teams in the US and Europe. We agree overlap hours at the start of every project.
+- How do you keep our data safe? NDA before any data, read-only access where possible, access only for the people on your project, and deletion confirmed in writing. How we handle client data.
+
+## Data handling
+- NDA before any data. Read-only exports for audits. Access limited to the people on the project. Data deleted at the end, confirmed in writing. Details: https://husig.ai/trust/

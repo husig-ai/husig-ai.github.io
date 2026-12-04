@@ -1,19 +1,59 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Artificial Intelligence on Husig.ai</title>
-    <link>https://husig.ai/categories/artificial-intelligence/</link>
-    <description>Recent content in Artificial Intelligence on Husig.ai</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 16 Jan 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://husig.ai/categories/artificial-intelligence/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Our Key Takeaways from AIConf 2026</title>
-      <link>https://husig.ai/posts/aiconf-2026-key-takeaways/</link>
-      <pubDate>Fri, 16 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/aiconf-2026-key-takeaways/</guid>
-      <description>Starting Our 2026 with AI Conference Last week, the HuSig.ai team had the privilege of attending AI Conf 2026: AI in Action, dubbed as Nepal&amp;rsquo;s first major AI conference, held on January 10 and 11, 2026, organized by Web Weekend Kathmandu (wwktm). The event brought together artificial intelligence practitioners, global researchers, and business leaders with engineers, designers, and AI builders from Nepal to share practical insights on building, deploying, securing, and evaluating AI in real products and systems.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Artificial Intelligence on HuSig</title>
+		<link>https://husig.ai/categories/artificial-intelligence/</link>
+		<description>Recent content in Artificial Intelligence on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/categories/artificial-intelligence/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>RLHF data: what good looks like</title>
+				<link>https://husig.ai/posts/rlhf-data-what-good-looks-like/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/rlhf-data-what-good-looks-like/</guid>
+				<description>&lt;p&gt;Reinforcement learning from human feedback (RLHF) teaches a model what people consider a good answer. The model produces two or more answers, a person says which is better, and the model is trained toward the preferred one. The idea is simple. The data is where it goes right or wrong.&lt;/p&gt;&#xA;&lt;p&gt;This is what we look for in RLHF and evaluation data, and how we try to produce it.&lt;/p&gt;&#xA;&lt;h2 id=&#34;a-preference-without-a-reason-is-half-a-label&#34;&gt;A preference without a reason is half a label&lt;/h2&gt;&#xA;&lt;p&gt;A ranking says &lt;em&gt;which&lt;/em&gt; answer is better. It does not say &lt;em&gt;why&lt;/em&gt;. Without the why:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Writing annotation guidelines that hold up</title>
+				<link>https://husig.ai/posts/annotation-guidelines-that-hold-up/</link>
+				<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/annotation-guidelines-that-hold-up/</guid>
+				<description>&lt;p&gt;When two careful people give the same item different labels, the usual cause is not carelessness. It is a guideline that allowed both answers. Fix the guideline and the labels follow.&lt;/p&gt;&#xA;&lt;p&gt;These are the habits we use to write guidelines that a whole team applies the same way.&lt;/p&gt;&#xA;&lt;h2 id=&#34;start-from-the-model-not-the-labels&#34;&gt;Start from the model, not the labels&lt;/h2&gt;&#xA;&lt;p&gt;Before listing labels, write one sentence on what the model will learn and what a wrong label costs. &amp;ldquo;The model routes support messages; a missed refund threat costs a chargeback&amp;rdquo; tells the annotator which mistakes matter most, and settles many edge cases before they are written down.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Human review is a feature, not a cost</title>
+				<link>https://husig.ai/posts/human-review-is-a-feature/</link>
+				<pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/human-review-is-a-feature/</guid>
+				<description>&lt;p&gt;Every agent we build ends with a person: a message is drafted, a person approves it; a lead is scored, a person decides whether to call; a number is computed, a person signs it off. People sometimes ask whether that defeats the point of automation.&lt;/p&gt;&#xA;&lt;p&gt;It does the opposite. The review step is what makes the automation safe to use, and it is where the system learns.&lt;/p&gt;&#xA;&lt;h2 id=&#34;why-keep-a-person&#34;&gt;Why keep a person&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Accountability.&lt;/strong&gt; A customer who gets a wrong message wants to know who sent it. &amp;ldquo;The model&amp;rdquo; is not an answer.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rare cases.&lt;/strong&gt; Agents handle the common case well and the rare case badly. A person spots the rare case in seconds.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Trust.&lt;/strong&gt; Teams adopt tools they can overrule. They quietly work around tools they cannot.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;design-the-review-to-be-fast&#34;&gt;Design the review to be fast&lt;/h2&gt;&#xA;&lt;p&gt;A review step that takes as long as doing the work by hand will be skipped. Make it quick:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evaluate your RAG system before your customers do</title>
+				<link>https://husig.ai/posts/evaluating-rag-before-customers-do/</link>
+				<pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/evaluating-rag-before-customers-do/</guid>
+				<description>&lt;p&gt;Retrieval-augmented generation (RAG) is the usual way to make a language model answer from your own documents: find the relevant passages, give them to the model, ask it to answer from them. It demos well. Then customers ask questions nobody tried, and it answers confidently and wrongly.&lt;/p&gt;&#xA;&lt;p&gt;The fix is not a better model. It is a test set, built before launch and rerun on every change.&lt;/p&gt;&#xA;&lt;h2 id=&#34;build-the-test-set-from-real-questions&#34;&gt;Build the test set from real questions&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Collect real questions: support tickets, sales emails, search logs. Not questions the team invents.&lt;/li&gt;&#xA;&lt;li&gt;For each, write the correct answer and mark which document and passage it comes from.&lt;/li&gt;&#xA;&lt;li&gt;Include questions the documents cannot answer. The right answer is &amp;ldquo;I don&amp;rsquo;t know&amp;rdquo;.&lt;/li&gt;&#xA;&lt;li&gt;Start small. A few dozen well-chosen questions find most problems.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;measure-the-two-halves-separately&#34;&gt;Measure the two halves separately&lt;/h2&gt;&#xA;&lt;p&gt;A RAG system can fail in two places, and you need to know which.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AI in the software lifecycle: where it helps and where it hurts</title>
+				<link>https://husig.ai/posts/ai-in-the-software-lifecycle/</link>
+				<pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/ai-in-the-software-lifecycle/</guid>
+				<description>&lt;p&gt;AI tools now touch every stage of building software: planning, writing code, reviewing it, testing it and shipping it. Used well, they make a small team move like a large one. Used without rules, they produce code nobody understands, faster.&lt;/p&gt;&#xA;&lt;p&gt;We use AI at every stage of our own work. These are the places it helps, the places it hurts, and the rules we keep.&lt;/p&gt;&#xA;&lt;h2 id=&#34;planning-and-specs&#34;&gt;Planning and specs&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; turning a rough request into a written spec, listing edge cases, finding what is missing.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; when the spec is accepted without a person deciding what matters. A model will happily write a thorough spec for the wrong thing.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; a person owns the spec and signs off what is out of scope.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;writing-code&#34;&gt;Writing code&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; boilerplate, migrations, tests for known behavior, porting code between languages, first drafts of well-understood features.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; security-sensitive code, anything touching money or personal data, and code that depends on decisions nobody wrote down.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; the agent works on a branch, in small changes, with a description of what it changed and why.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;review&#34;&gt;Review&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; a model reviewing a change catches typos, missing error handling and inconsistent naming before a person looks.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; when model review replaces human review. Two models agreeing is not a check.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; every change that ships is read by a person who could have written it.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;tests&#34;&gt;Tests&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; generating test cases from a spec, especially the boring ones: empty inputs, long inputs, wrong types.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; tests written from the code instead of the spec. They confirm what the code does, not what it should do.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; tests come from the spec or from real bugs, and a failing test is never &amp;ldquo;fixed&amp;rdquo; by changing the test without a reason written down.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;release-and-operations&#34;&gt;Release and operations&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; release notes, change summaries, first triage of errors.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; automated changes to production without a person in the loop.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; agents can propose a release; a person approves it.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;what-to-set-up-first&#34;&gt;What to set up first&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Decide what an agent may touch, and what it may not: secrets, billing, authentication, personal data.&lt;/li&gt;&#xA;&lt;li&gt;Require small changes with written intent.&lt;/li&gt;&#xA;&lt;li&gt;Keep human review on everything that ships.&lt;/li&gt;&#xA;&lt;li&gt;Run the tests on every change, and treat flaky tests as bugs.&lt;/li&gt;&#xA;&lt;li&gt;Write down where the agent made a mistake, and turn each one into a rule.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;None of this slows a team down. It is what lets you keep the speed when the codebase is a year old. If you want help setting it up, this is part of &lt;a href=&#34;https://husig.ai/build/#ai-sdlc&#34;&gt;AI across your software lifecycle&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Our Key Takeaways from AIConf 2026</title>
+				<link>https://husig.ai/posts/aiconf-2026-key-takeaways/</link>
+				<pubDate>Fri, 16 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/aiconf-2026-key-takeaways/</guid>
+				<description>&lt;h2 id=&#34;starting-our-2026-with-ai-conference&#34;&gt;Starting Our 2026 with AI Conference&lt;/h2&gt;&#xA;&lt;p&gt;Last week, the &lt;a href=&#34;http://husig.ai&#34;&gt;HuSig.ai&lt;/a&gt; team had the privilege of attending &lt;strong&gt;AI Conf 2026: AI in Action&lt;/strong&gt;, dubbed as Nepal&amp;rsquo;s first major AI conference, held on January 10 and 11, 2026, organized by Web Weekend Kathmandu (wwktm). The event brought together artificial intelligence practitioners, global researchers, and business leaders with engineers, designers, and AI builders from Nepal to share practical insights on building, deploying, securing, and evaluating AI in real products and systems.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Coding-Agents on HuSig</title>
+		<link>https://husig.ai/tags/coding-agents/</link>
+		<description>Recent content in Coding-Agents on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 08 Apr 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/coding-agents/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AI in the software lifecycle: where it helps and where it hurts</title>
+				<link>https://husig.ai/posts/ai-in-the-software-lifecycle/</link>
+				<pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/ai-in-the-software-lifecycle/</guid>
+				<description>&lt;p&gt;AI tools now touch every stage of building software: planning, writing code, reviewing it, testing it and shipping it. Used well, they make a small team move like a large one. Used without rules, they produce code nobody understands, faster.&lt;/p&gt;&#xA;&lt;p&gt;We use AI at every stage of our own work. These are the places it helps, the places it hurts, and the rules we keep.&lt;/p&gt;&#xA;&lt;h2 id=&#34;planning-and-specs&#34;&gt;Planning and specs&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; turning a rough request into a written spec, listing edge cases, finding what is missing.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; when the spec is accepted without a person deciding what matters. A model will happily write a thorough spec for the wrong thing.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; a person owns the spec and signs off what is out of scope.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;writing-code&#34;&gt;Writing code&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; boilerplate, migrations, tests for known behavior, porting code between languages, first drafts of well-understood features.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; security-sensitive code, anything touching money or personal data, and code that depends on decisions nobody wrote down.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; the agent works on a branch, in small changes, with a description of what it changed and why.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;review&#34;&gt;Review&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; a model reviewing a change catches typos, missing error handling and inconsistent naming before a person looks.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; when model review replaces human review. Two models agreeing is not a check.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; every change that ships is read by a person who could have written it.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;tests&#34;&gt;Tests&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; generating test cases from a spec, especially the boring ones: empty inputs, long inputs, wrong types.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; tests written from the code instead of the spec. They confirm what the code does, not what it should do.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; tests come from the spec or from real bugs, and a failing test is never &amp;ldquo;fixed&amp;rdquo; by changing the test without a reason written down.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;release-and-operations&#34;&gt;Release and operations&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; release notes, change summaries, first triage of errors.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; automated changes to production without a person in the loop.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; agents can propose a release; a person approves it.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;what-to-set-up-first&#34;&gt;What to set up first&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Decide what an agent may touch, and what it may not: secrets, billing, authentication, personal data.&lt;/li&gt;&#xA;&lt;li&gt;Require small changes with written intent.&lt;/li&gt;&#xA;&lt;li&gt;Keep human review on everything that ships.&lt;/li&gt;&#xA;&lt;li&gt;Run the tests on every change, and treat flaky tests as bugs.&lt;/li&gt;&#xA;&lt;li&gt;Write down where the agent made a mistake, and turn each one into a rule.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;None of this slows a team down. It is what lets you keep the speed when the codebase is a year old. If you want help setting it up, this is part of &lt;a href=&#34;https://husig.ai/build/#ai-sdlc&#34;&gt;AI across your software lifecycle&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

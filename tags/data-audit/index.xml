@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Data-Audit on HuSig</title>
+		<link>https://husig.ai/tags/data-audit/</link>
+		<description>Recent content in Data-Audit on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 28 Oct 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/data-audit/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Evidence rows: every number should come with the rows behind it</title>
+				<link>https://husig.ai/posts/evidence-rows/</link>
+				<pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/evidence-rows/</guid>
+				<description>&lt;p&gt;Most data reports ask you to trust them. A chart shows a drop, a slide says a channel is underperforming, a dashboard tile turns red. You either believe it or you do not.&lt;/p&gt;&#xA;&lt;p&gt;We write findings differently. Every number comes with the rows that produce it, and the query to produce them again. We call those the evidence rows.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-an-evidence-row-looks-like&#34;&gt;What an evidence row looks like&lt;/h2&gt;&#xA;&lt;p&gt;For each finding, the report shows:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The data you already have is enough to start</title>
+				<link>https://husig.ai/posts/the-data-you-have-is-enough/</link>
+				<pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/the-data-you-have-is-enough/</guid>
+				<description>&lt;p&gt;A common reason teams give for not looking at their data: &amp;ldquo;We need to clean it up first.&amp;rdquo; Or: &amp;ldquo;We should hire a data person.&amp;rdquo; Or: &amp;ldquo;Once the warehouse is set up.&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;All three are reasonable, and all three delay the question that matters: where is the business losing money that the data already shows?&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-you-need-to-start&#34;&gt;What you need to start&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Orders or bookings&lt;/strong&gt; with a timestamp, an amount and a customer.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Sends&lt;/strong&gt; from your email or messaging tool, with opens and clicks if you have them.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Signups&lt;/strong&gt; with the channel they came from.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;That is usually enough. These exports live in tools you already pay for: your shop, your CRM, your email platform. None of them needs a warehouse to download.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

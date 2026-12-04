@@ -1,19 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Growth on Husig.ai</title>
-    <link>https://husig.ai/tags/growth/</link>
-    <description>Recent content in Growth on Husig.ai</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://husig.ai/tags/growth/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>How we built a referral system without touching a single line of client code</title>
-      <link>https://husig.ai/posts/referral_system/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/referral_system/</guid>
-      <description>How we created a platform-agnostic referral tracking system that increased organizer acquisition by 40%&#xA;A ticketing startup came to us with a growth challenge: they wanted to launch a referral program to acquire new event organizers, but their engineering team was already stretched thin. They couldn&amp;rsquo;t afford to build referral infrastructure into their core platform.&#xA;Most referral solutions—Rewardful, FirstPromoter, PartnerStack—require deep integration with your billing and user systems. That wasn&amp;rsquo;t an option here.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Growth on HuSig</title>
+		<link>https://husig.ai/tags/growth/</link>
+		<description>Recent content in Growth on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 11 Feb 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/growth/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The data you already have is enough to start</title>
+				<link>https://husig.ai/posts/the-data-you-have-is-enough/</link>
+				<pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/the-data-you-have-is-enough/</guid>
+				<description>&lt;p&gt;A common reason teams give for not looking at their data: &amp;ldquo;We need to clean it up first.&amp;rdquo; Or: &amp;ldquo;We should hire a data person.&amp;rdquo; Or: &amp;ldquo;Once the warehouse is set up.&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;All three are reasonable, and all three delay the question that matters: where is the business losing money that the data already shows?&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-you-need-to-start&#34;&gt;What you need to start&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Orders or bookings&lt;/strong&gt; with a timestamp, an amount and a customer.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Sends&lt;/strong&gt; from your email or messaging tool, with opens and clicks if you have them.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Signups&lt;/strong&gt; with the channel they came from.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;That is usually enough. These exports live in tools you already pay for: your shop, your CRM, your email platform. None of them needs a warehouse to download.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How we built a referral system without touching a single line of client code</title>
+				<link>https://husig.ai/posts/referral_system/</link>
+				<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/referral_system/</guid>
+				<description>&lt;p&gt;&lt;em&gt;How we created a platform-agnostic referral tracking system for a ticketing startup&lt;/em&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;A ticketing startup came to us with a growth challenge: they wanted to launch a referral program to acquire new event organizers, but their engineering team was already stretched thin. They couldn&amp;rsquo;t afford to build referral infrastructure into their core platform.&lt;/p&gt;&#xA;&lt;p&gt;Most referral solutions—Rewardful, FirstPromoter, PartnerStack—require deep integration with your billing and user systems. That wasn&amp;rsquo;t an option here.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

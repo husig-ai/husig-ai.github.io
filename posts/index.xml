@@ -1,68 +1,164 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Posts on Husig.ai</title>
-    <link>https://husig.ai/posts/</link>
-    <description>Recent content in Posts on Husig.ai</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Tue, 09 Jun 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://husig.ai/posts/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Wasserstein Distance as a Loss Function for Image Morphing</title>
-      <link>https://husig.ai/posts/wasserstein/</link>
-      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/wasserstein/</guid>
-      <description>Overview This project implements a complete Wasserstein-based image morphing system from scratch — no POT, no GeomLoss, no external OT libraries. It transforms an MNIST digit &amp;lsquo;3&amp;rsquo; into a digit &amp;lsquo;8&amp;rsquo; via the Wasserstein geodesic in the space of probability measures, and contrasts the result against naive pixel blending. The project covers the full pipeline from discrete probability measures and entropic regularization to log-domain Sinkhorn iterations, Kantorovich duality verification, and displacement interpolation on the space of probability measures.</description>
-    </item>
-    <item>
-      <title>Annotation, Drift, and the Hidden Geometry of AV LiDAR</title>
-      <link>https://husig.ai/posts/avlidar/</link>
-      <pubDate>Wed, 04 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/avlidar/</guid>
-      <description>Everyone talks about the models. PointPillars, CenterPoint, TransFusion, pick your architecture, throw a leaderboard number on it, ship a blog post. But if you&amp;rsquo;ve actually operated AV LiDAR pipelines in production, you know the model is maybe 20% of the problem.&#xA;The other 80%? Annotation quality assurance, ground truth validation, orientation math that breaks at edge cases, model drift that nobody notices until a safety team flags it six weeks later, and the human-in-the-loop workflows that keep the whole thing from quietly degrading.</description>
-    </item>
-    <item>
-      <title>Our Key Takeaways from AIConf 2026</title>
-      <link>https://husig.ai/posts/aiconf-2026-key-takeaways/</link>
-      <pubDate>Fri, 16 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/aiconf-2026-key-takeaways/</guid>
-      <description>Starting Our 2026 with AI Conference Last week, the HuSig.ai team had the privilege of attending AI Conf 2026: AI in Action, dubbed as Nepal&amp;rsquo;s first major AI conference, held on January 10 and 11, 2026, organized by Web Weekend Kathmandu (wwktm). The event brought together artificial intelligence practitioners, global researchers, and business leaders with engineers, designers, and AI builders from Nepal to share practical insights on building, deploying, securing, and evaluating AI in real products and systems.</description>
-    </item>
-    <item>
-      <title>How we built a referral system without touching a single line of client code</title>
-      <link>https://husig.ai/posts/referral_system/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/referral_system/</guid>
-      <description>How we created a platform-agnostic referral tracking system that increased organizer acquisition by 40%&#xA;A ticketing startup came to us with a growth challenge: they wanted to launch a referral program to acquire new event organizers, but their engineering team was already stretched thin. They couldn&amp;rsquo;t afford to build referral infrastructure into their core platform.&#xA;Most referral solutions—Rewardful, FirstPromoter, PartnerStack—require deep integration with your billing and user systems. That wasn&amp;rsquo;t an option here.</description>
-    </item>
-    <item>
-      <title>How we built an AI-Powered newsletter that increased ticket sales by 134%</title>
-      <link>https://husig.ai/posts/ai_newsletter/</link>
-      <pubDate>Mon, 29 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/ai_newsletter/</guid>
-      <description>A case study in turning event data into personalized engagement&#xA;A ticketing startup approached us with a familiar problem: they had thousands of users across dozens of cities, but their email marketing felt like shouting into the void. Generic blast emails. Low open rates. Even lower conversions.&#xA;They needed a system that could understand their users—where they lived, what events they attended, what they might want next—and reach them with the right message at the right time.</description>
-    </item>
-    <item>
-      <title>What Actually Matters in AI for 2026: A Reality Check for Businesses</title>
-      <link>https://husig.ai/posts/ai-business-trends-2026-reality-check/</link>
-      <pubDate>Mon, 29 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/ai-business-trends-2026-reality-check/</guid>
-      <description>At Husig.ai, we spend our days in the trenches of digital transformation—navigating messy spreadsheets, legacy databases, and the manual processes that keep businesses running. We’re often asked if we’re building the next &amp;ldquo;world-changing&amp;rdquo; super-intelligence.&#xA;Our answer? No. We’re building tools that help you finish your work by 5 PM.&#xA;However, to build for today, we have to keep an eye on where the giants are heading. We recently analyzed the 2026 outlooks from Microsoft and Google Cloud.</description>
-    </item>
-    <item>
-      <title>How we built a synthetic data platform that cut ML development time by 60%</title>
-      <link>https://husig.ai/posts/fabri/</link>
-      <pubDate>Tue, 02 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/fabri/</guid>
-      <description>How synthetic data generation transformed ML development workflows&#xA;Machine learning teams waste weeks waiting for production data access. Legal reviews, anonymization pipelines, compliance approvals—by the time data arrives, project timelines have slipped. Development environments sit empty while engineers context-switch to other work.&#xA;We saw this problem across multiple client engagements and decided to build a solution: Fabri, a synthetic data generation platform that gives ML teams realistic, privacy-safe datasets in minutes instead of weeks.</description>
-    </item>
-    <item>
-      <title>How we built a data obfuscation platform that made production data shareable</title>
-      <link>https://husig.ai/posts/incog/</link>
-      <pubDate>Sun, 02 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/incog/</guid>
-      <description>How intelligent data obfuscation unlocked collaboration without compromising privacy&#xA;Companies sit on valuable production data they can&amp;rsquo;t share—with vendors, partners, or even internal teams. PII regulations, contractual obligations, and security policies lock data behind approval processes that take weeks.&#xA;A healthcare company can&amp;rsquo;t share patient data with an ML vendor. A bank can&amp;rsquo;t give transaction logs to a fraud detection partner. An e-commerce platform can&amp;rsquo;t export customer behavior to their analytics consultants.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Posts on HuSig</title>
+		<link>https://husig.ai/posts/</link>
+		<description>Recent content in Posts on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>RLHF data: what good looks like</title>
+				<link>https://husig.ai/posts/rlhf-data-what-good-looks-like/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/rlhf-data-what-good-looks-like/</guid>
+				<description>&lt;p&gt;Reinforcement learning from human feedback (RLHF) teaches a model what people consider a good answer. The model produces two or more answers, a person says which is better, and the model is trained toward the preferred one. The idea is simple. The data is where it goes right or wrong.&lt;/p&gt;&#xA;&lt;p&gt;This is what we look for in RLHF and evaluation data, and how we try to produce it.&lt;/p&gt;&#xA;&lt;h2 id=&#34;a-preference-without-a-reason-is-half-a-label&#34;&gt;A preference without a reason is half a label&lt;/h2&gt;&#xA;&lt;p&gt;A ranking says &lt;em&gt;which&lt;/em&gt; answer is better. It does not say &lt;em&gt;why&lt;/em&gt;. Without the why:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Writing annotation guidelines that hold up</title>
+				<link>https://husig.ai/posts/annotation-guidelines-that-hold-up/</link>
+				<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/annotation-guidelines-that-hold-up/</guid>
+				<description>&lt;p&gt;When two careful people give the same item different labels, the usual cause is not carelessness. It is a guideline that allowed both answers. Fix the guideline and the labels follow.&lt;/p&gt;&#xA;&lt;p&gt;These are the habits we use to write guidelines that a whole team applies the same way.&lt;/p&gt;&#xA;&lt;h2 id=&#34;start-from-the-model-not-the-labels&#34;&gt;Start from the model, not the labels&lt;/h2&gt;&#xA;&lt;p&gt;Before listing labels, write one sentence on what the model will learn and what a wrong label costs. &amp;ldquo;The model routes support messages; a missed refund threat costs a chargeback&amp;rdquo; tells the annotator which mistakes matter most, and settles many edge cases before they are written down.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evidence rows: every number should come with the rows behind it</title>
+				<link>https://husig.ai/posts/evidence-rows/</link>
+				<pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/evidence-rows/</guid>
+				<description>&lt;p&gt;Most data reports ask you to trust them. A chart shows a drop, a slide says a channel is underperforming, a dashboard tile turns red. You either believe it or you do not.&lt;/p&gt;&#xA;&lt;p&gt;We write findings differently. Every number comes with the rows that produce it, and the query to produce them again. We call those the evidence rows.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-an-evidence-row-looks-like&#34;&gt;What an evidence row looks like&lt;/h2&gt;&#xA;&lt;p&gt;For each finding, the report shows:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Human review is a feature, not a cost</title>
+				<link>https://husig.ai/posts/human-review-is-a-feature/</link>
+				<pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/human-review-is-a-feature/</guid>
+				<description>&lt;p&gt;Every agent we build ends with a person: a message is drafted, a person approves it; a lead is scored, a person decides whether to call; a number is computed, a person signs it off. People sometimes ask whether that defeats the point of automation.&lt;/p&gt;&#xA;&lt;p&gt;It does the opposite. The review step is what makes the automation safe to use, and it is where the system learns.&lt;/p&gt;&#xA;&lt;h2 id=&#34;why-keep-a-person&#34;&gt;Why keep a person&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Accountability.&lt;/strong&gt; A customer who gets a wrong message wants to know who sent it. &amp;ldquo;The model&amp;rdquo; is not an answer.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rare cases.&lt;/strong&gt; Agents handle the common case well and the rare case badly. A person spots the rare case in seconds.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Trust.&lt;/strong&gt; Teams adopt tools they can overrule. They quietly work around tools they cannot.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;design-the-review-to-be-fast&#34;&gt;Design the review to be fast&lt;/h2&gt;&#xA;&lt;p&gt;A review step that takes as long as doing the work by hand will be skipped. Make it quick:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Building a SaaS product with AI coding tools: what still needs engineers</title>
+				<link>https://husig.ai/posts/building-saas-with-ai-tools/</link>
+				<pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/building-saas-with-ai-tools/</guid>
+				<description>&lt;p&gt;A founder can now go from an idea to a working SaaS demo in a week with AI coding tools. That is real, and it changes what a first version costs. What has not changed is what happens when the demo meets paying customers, real data and an attacker.&lt;/p&gt;&#xA;&lt;p&gt;These are the parts that still need engineering judgment. We check them on every product we build, including our own.&lt;/p&gt;&#xA;&lt;h2 id=&#34;authentication-and-access&#34;&gt;Authentication and access&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Who can see which data? Generated code often checks that a user is logged in, and forgets to check that the record belongs to them.&lt;/li&gt;&#xA;&lt;li&gt;Roles and permissions should be tested, not assumed.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;secrets&#34;&gt;Secrets&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;API keys end up in the frontend, in mobile app bundles and in git history. Each one needs to be found, moved to the server and rotated.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;personal-data&#34;&gt;Personal data&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;List every field sent to a third party, including the language model. Remove what the task does not need.&lt;/li&gt;&#xA;&lt;li&gt;Know where your data is hosted, and be able to say so to a customer who asks.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;payments-and-money&#34;&gt;Payments and money&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Webhooks retried twice, refunds issued twice, prices rounded differently in two places. Money code needs tests written from the rules, not from the code.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;tests-and-deploys&#34;&gt;Tests and deploys&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;A product that ships without tests ships without a way to change it safely. Start with tests for the flows customers pay for.&lt;/li&gt;&#xA;&lt;li&gt;Deploys should be repeatable by someone other than the person who set them up.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;costs&#34;&gt;Costs&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Hosting and model costs that are invisible at ten users can dominate at a thousand. Measure cost per active customer early.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;operations&#34;&gt;Operations&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Logs you can search, alerts that reach a person, and a way to roll back.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;the-order-we-would-do-it-in&#34;&gt;The order we would do it in&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Secrets and access, before anything else.&lt;/li&gt;&#xA;&lt;li&gt;Personal data and where it lives.&lt;/li&gt;&#xA;&lt;li&gt;Tests for the paid flows, then money code.&lt;/li&gt;&#xA;&lt;li&gt;Deploys, logs and alerts.&lt;/li&gt;&#xA;&lt;li&gt;Cost per customer.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Building fast with AI tools is a good way to start a SaaS product. The list above is how it survives its first year. It is what we cover when we &lt;a href=&#34;https://husig.ai/build/#saas&#34;&gt;build SaaS products&lt;/a&gt; and in taking &lt;a href=&#34;https://husig.ai/build/#poc-to-production&#34;&gt;a vibe-coded POC to production&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evaluate your RAG system before your customers do</title>
+				<link>https://husig.ai/posts/evaluating-rag-before-customers-do/</link>
+				<pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/evaluating-rag-before-customers-do/</guid>
+				<description>&lt;p&gt;Retrieval-augmented generation (RAG) is the usual way to make a language model answer from your own documents: find the relevant passages, give them to the model, ask it to answer from them. It demos well. Then customers ask questions nobody tried, and it answers confidently and wrongly.&lt;/p&gt;&#xA;&lt;p&gt;The fix is not a better model. It is a test set, built before launch and rerun on every change.&lt;/p&gt;&#xA;&lt;h2 id=&#34;build-the-test-set-from-real-questions&#34;&gt;Build the test set from real questions&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Collect real questions: support tickets, sales emails, search logs. Not questions the team invents.&lt;/li&gt;&#xA;&lt;li&gt;For each, write the correct answer and mark which document and passage it comes from.&lt;/li&gt;&#xA;&lt;li&gt;Include questions the documents cannot answer. The right answer is &amp;ldquo;I don&amp;rsquo;t know&amp;rdquo;.&lt;/li&gt;&#xA;&lt;li&gt;Start small. A few dozen well-chosen questions find most problems.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;measure-the-two-halves-separately&#34;&gt;Measure the two halves separately&lt;/h2&gt;&#xA;&lt;p&gt;A RAG system can fail in two places, and you need to know which.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Wasserstein Distance as a Loss Function for Image Morphing</title>
+				<link>https://husig.ai/posts/wasserstein/</link>
+				<pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/wasserstein/</guid>
+				<description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;This project implements a complete &lt;strong&gt;Wasserstein-based image morphing system from scratch&lt;/strong&gt; — no POT, no GeomLoss, no external OT libraries. It transforms an MNIST digit &amp;lsquo;3&amp;rsquo; into a digit &amp;lsquo;8&amp;rsquo; via the Wasserstein geodesic in the space of probability measures, and contrasts the result against naive pixel blending. The project covers the full pipeline from discrete probability measures and entropic regularization to log-domain Sinkhorn iterations, Kantorovich duality verification, and displacement interpolation on the space of probability measures.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Before you hire a data person, answer these five questions</title>
+				<link>https://husig.ai/posts/before-you-hire-a-data-person/</link>
+				<pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/before-you-hire-a-data-person/</guid>
+				<description>&lt;p&gt;The first data hire often goes wrong for a simple reason: nobody could say what the person was for. They arrive, find the data scattered across tools, spend months building pipes, and leave before anyone sees a result.&lt;/p&gt;&#xA;&lt;p&gt;Answer these five questions before you write the job post.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-what-decision-will-this-person-change&#34;&gt;1. What decision will this person change?&lt;/h2&gt;&#xA;&lt;p&gt;Not &amp;ldquo;use our data better&amp;rdquo;. A decision: which channel gets next month&amp;rsquo;s budget, which customers get a call, which product to stop selling. If you cannot name one, the role is not ready.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AI in the software lifecycle: where it helps and where it hurts</title>
+				<link>https://husig.ai/posts/ai-in-the-software-lifecycle/</link>
+				<pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/ai-in-the-software-lifecycle/</guid>
+				<description>&lt;p&gt;AI tools now touch every stage of building software: planning, writing code, reviewing it, testing it and shipping it. Used well, they make a small team move like a large one. Used without rules, they produce code nobody understands, faster.&lt;/p&gt;&#xA;&lt;p&gt;We use AI at every stage of our own work. These are the places it helps, the places it hurts, and the rules we keep.&lt;/p&gt;&#xA;&lt;h2 id=&#34;planning-and-specs&#34;&gt;Planning and specs&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; turning a rough request into a written spec, listing edge cases, finding what is missing.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; when the spec is accepted without a person deciding what matters. A model will happily write a thorough spec for the wrong thing.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; a person owns the spec and signs off what is out of scope.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;writing-code&#34;&gt;Writing code&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; boilerplate, migrations, tests for known behavior, porting code between languages, first drafts of well-understood features.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; security-sensitive code, anything touching money or personal data, and code that depends on decisions nobody wrote down.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; the agent works on a branch, in small changes, with a description of what it changed and why.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;review&#34;&gt;Review&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; a model reviewing a change catches typos, missing error handling and inconsistent naming before a person looks.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; when model review replaces human review. Two models agreeing is not a check.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; every change that ships is read by a person who could have written it.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;tests&#34;&gt;Tests&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; generating test cases from a spec, especially the boring ones: empty inputs, long inputs, wrong types.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; tests written from the code instead of the spec. They confirm what the code does, not what it should do.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; tests come from the spec or from real bugs, and a failing test is never &amp;ldquo;fixed&amp;rdquo; by changing the test without a reason written down.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;release-and-operations&#34;&gt;Release and operations&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Helps:&lt;/strong&gt; release notes, change summaries, first triage of errors.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hurts:&lt;/strong&gt; automated changes to production without a person in the loop.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rule:&lt;/strong&gt; agents can propose a release; a person approves it.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;what-to-set-up-first&#34;&gt;What to set up first&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Decide what an agent may touch, and what it may not: secrets, billing, authentication, personal data.&lt;/li&gt;&#xA;&lt;li&gt;Require small changes with written intent.&lt;/li&gt;&#xA;&lt;li&gt;Keep human review on everything that ships.&lt;/li&gt;&#xA;&lt;li&gt;Run the tests on every change, and treat flaky tests as bugs.&lt;/li&gt;&#xA;&lt;li&gt;Write down where the agent made a mistake, and turn each one into a rule.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;None of this slows a team down. It is what lets you keep the speed when the codebase is a year old. If you want help setting it up, this is part of &lt;a href=&#34;https://husig.ai/build/#ai-sdlc&#34;&gt;AI across your software lifecycle&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Annotation, Drift, and the Hidden Geometry of AV LiDAR</title>
+				<link>https://husig.ai/posts/avlidar/</link>
+				<pubDate>Wed, 04 Mar 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/avlidar/</guid>
+				<description>&lt;p&gt;Everyone talks about the models. PointPillars, CenterPoint, TransFusion, pick your architecture, throw a leaderboard number on it, ship a blog post. But if you&amp;rsquo;ve actually operated AV LiDAR pipelines in production, you know the model is maybe 20% of the problem.&lt;/p&gt;&#xA;&lt;p&gt;The other 80%? Annotation quality assurance, ground truth validation, orientation math that breaks at edge cases, model drift that nobody notices until a safety team flags it six weeks later, and the human-in-the-loop workflows that keep the whole thing from quietly degrading.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The data you already have is enough to start</title>
+				<link>https://husig.ai/posts/the-data-you-have-is-enough/</link>
+				<pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/the-data-you-have-is-enough/</guid>
+				<description>&lt;p&gt;A common reason teams give for not looking at their data: &amp;ldquo;We need to clean it up first.&amp;rdquo; Or: &amp;ldquo;We should hire a data person.&amp;rdquo; Or: &amp;ldquo;Once the warehouse is set up.&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;All three are reasonable, and all three delay the question that matters: where is the business losing money that the data already shows?&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-you-need-to-start&#34;&gt;What you need to start&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Orders or bookings&lt;/strong&gt; with a timestamp, an amount and a customer.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Sends&lt;/strong&gt; from your email or messaging tool, with opens and clicks if you have them.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Signups&lt;/strong&gt; with the channel they came from.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;That is usually enough. These exports live in tools you already pay for: your shop, your CRM, your email platform. None of them needs a warehouse to download.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Our Key Takeaways from AIConf 2026</title>
+				<link>https://husig.ai/posts/aiconf-2026-key-takeaways/</link>
+				<pubDate>Fri, 16 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/aiconf-2026-key-takeaways/</guid>
+				<description>&lt;h2 id=&#34;starting-our-2026-with-ai-conference&#34;&gt;Starting Our 2026 with AI Conference&lt;/h2&gt;&#xA;&lt;p&gt;Last week, the &lt;a href=&#34;http://husig.ai&#34;&gt;HuSig.ai&lt;/a&gt; team had the privilege of attending &lt;strong&gt;AI Conf 2026: AI in Action&lt;/strong&gt;, dubbed as Nepal&amp;rsquo;s first major AI conference, held on January 10 and 11, 2026, organized by Web Weekend Kathmandu (wwktm). The event brought together artificial intelligence practitioners, global researchers, and business leaders with engineers, designers, and AI builders from Nepal to share practical insights on building, deploying, securing, and evaluating AI in real products and systems.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How we built a referral system without touching a single line of client code</title>
+				<link>https://husig.ai/posts/referral_system/</link>
+				<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/referral_system/</guid>
+				<description>&lt;p&gt;&lt;em&gt;How we created a platform-agnostic referral tracking system for a ticketing startup&lt;/em&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;A ticketing startup came to us with a growth challenge: they wanted to launch a referral program to acquire new event organizers, but their engineering team was already stretched thin. They couldn&amp;rsquo;t afford to build referral infrastructure into their core platform.&lt;/p&gt;&#xA;&lt;p&gt;Most referral solutions—Rewardful, FirstPromoter, PartnerStack—require deep integration with your billing and user systems. That wasn&amp;rsquo;t an option here.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How we built an AI-powered newsletter for a ticketing startup</title>
+				<link>https://husig.ai/posts/ai_newsletter/</link>
+				<pubDate>Mon, 29 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/ai_newsletter/</guid>
+				<description>&lt;p&gt;&lt;em&gt;A case study in turning event data into personalized engagement&lt;/em&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;A ticketing startup approached us with a familiar problem: they had thousands of users across dozens of cities, but their email marketing felt like shouting into the void. Generic blast emails. Low open rates. Even lower conversions.&lt;/p&gt;&#xA;&lt;p&gt;They needed a system that could understand their users—where they lived, what events they attended, what they might want next—and reach them with the right message at the right time.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>What Actually Matters in AI for 2026: A Reality Check for Businesses</title>
+				<link>https://husig.ai/posts/ai-business-trends-2026-reality-check/</link>
+				<pubDate>Mon, 29 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/ai-business-trends-2026-reality-check/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;../../images/blog/ai_2026.png&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; /&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;At &lt;a href=&#34;https://husig.ai/&#34;&gt;Husig.ai&lt;/a&gt;, we spend our days in the trenches of digital transformation—navigating messy spreadsheets, legacy databases, and the manual processes that keep businesses running. We’re often asked if we’re building the next &amp;ldquo;world-changing&amp;rdquo; super-intelligence.&lt;/p&gt;&#xA;&lt;p&gt;Our answer? &lt;strong&gt;No.&lt;/strong&gt; We’re building tools that help you finish your work by 5 PM.&lt;/p&gt;&#xA;&lt;p&gt;However, to build for today, we have to keep an eye on where the giants are heading. We recently analyzed the 2026 outlooks from &lt;a href=&#34;https://news.microsoft.com/source/features/ai/whats-next-in-ai-7-trends-to-watch-in-2026/&#34;&gt;Microsoft&lt;/a&gt; and &lt;a href=&#34;https://blog.google/products/google-cloud/ai-business-trends-report-2026/&#34;&gt;Google Cloud&lt;/a&gt;. While they use big words like &amp;ldquo;Agentic Workflows&amp;rdquo; and &amp;ldquo;Repository Intelligence,&amp;rdquo; the underlying message is clear: &lt;strong&gt;2026 is the year AI stops being a &amp;ldquo;cool tool&amp;rdquo; and starts being a &amp;ldquo;coworker.&amp;rdquo;&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How we built Fabri, a synthetic data platform for ML teams</title>
+				<link>https://husig.ai/posts/fabri/</link>
+				<pubDate>Tue, 02 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/fabri/</guid>
+				<description>&lt;p&gt;&lt;em&gt;How synthetic data generation transformed ML development workflows&lt;/em&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Machine learning teams waste weeks waiting for production data access. Legal reviews, anonymization pipelines, compliance approvals—by the time data arrives, project timelines have slipped. Development environments sit empty while engineers context-switch to other work.&lt;/p&gt;&#xA;&lt;p&gt;We saw this problem across multiple client engagements and decided to build a solution: Fabri, a synthetic data generation platform that gives ML teams realistic, privacy-safe datasets in minutes instead of weeks.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How we built a data obfuscation platform that made production data shareable</title>
+				<link>https://husig.ai/posts/incog/</link>
+				<pubDate>Sun, 02 Nov 2025 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/incog/</guid>
+				<description>&lt;p&gt;&lt;em&gt;How intelligent data obfuscation unlocked collaboration without compromising privacy&lt;/em&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Companies sit on valuable production data they can&amp;rsquo;t share—with vendors, partners, or even internal teams. PII regulations, contractual obligations, and security policies lock data behind approval processes that take weeks.&lt;/p&gt;&#xA;&lt;p&gt;A healthcare company can&amp;rsquo;t share patient data with an ML vendor. A bank can&amp;rsquo;t give transaction logs to a fraud detection partner. An e-commerce platform can&amp;rsquo;t export customer behavior to their analytics consultants.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Paper notes: Adam: A Method for Stochastic Optimization</title>
+				<link>https://husig.ai/posts/adam/</link>
+				<pubDate>Thu, 19 Dec 2024 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/adam/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Author: Diederik P. Kingma, Jimmy Ba&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Published on 2014&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;abstract&#34;&gt;Abstract&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;We introduce Adam, an algorithm for &lt;strong&gt;first-order gradient-based optimization&lt;/strong&gt; of stochastic objective functions, based on adaptive estimates of &lt;strong&gt;lower-order moments&lt;/strong&gt;. The method is straightforward to implement, is computationally efficient, has little memory requirements, is invariant to diagonal rescaling of the gradients, and is well suited for problems that are large in terms of data and/or parameters. The method is also appropriate for non-stationary objectives and problems with very noisy and/or sparse gradients. The hyper-parameters have intuitive interpretations and typically require little tuning. Some connections to related algorithms, on which Adam was inspired, are discussed. We also analyze the theoretical convergence properties of the algorithm and provide a regret bound on the convergence rate that is comparable to the best known results under the online convex optimization framework. Empirical results demonstrate that Adam works well in practice and compares favorably to other stochastic optimization methods. Finally, we discuss AdaMax, a variant of Adam based on the infinity norm.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>Paper notes: Deep Residual Learning for Image Recognition</title>
+				<link>https://husig.ai/posts/resnets/</link>
+				<pubDate>Sat, 07 Dec 2024 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/resnets/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Author: Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Published on 2015&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;abstract&#34;&gt;Abstract&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers&amp;mdash;8x deeper than VGG nets but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task. We also present analysis on CIFAR-10 with 100 and 1000 layers.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>Paper notes: In-Depth Analysis of the Segment Anything Model (SAM)</title>
+				<link>https://husig.ai/posts/segment_anything/</link>
+				<pubDate>Tue, 05 Nov 2024 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/segment_anything/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Authors: Alexander Kirillov, Eric Mintun, Nikhila Ravi, Hanzi Mao, Chloe Rolland, Laura Gustafson, Tete Xiao, Spencer Whitehead, Alexander C. Berg, Wan-Yen Lo, Piotr Dollár, Ross Girshick&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Published on 2023&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;The &lt;strong&gt;Segment Anything Model (SAM)&lt;/strong&gt; was developed by Meta AI as a foundation model for image segmentation tasks. The goal of SAM is to create a universal model that can efficiently handle various segmentation tasks with minimal &lt;strong&gt;prompting&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Figure: &lt;a href=&#34;https://uploads-ssl.webflow.com/641bc1f4cda8707686f07277/643d06676d8d2025ce33b806_ezgif.com-video-to-gif-2.gif&#34;&gt;view the figure at uploads-ssl.webflow.com&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Paper notes: Statistical Modeling: The Two Cultures</title>
+				<link>https://husig.ai/posts/statistical_modelling_two_cultures/</link>
+				<pubDate>Thu, 22 Feb 2024 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/statistical_modelling_two_cultures/</guid>
+				<description>&lt;h2 id=&#34;abstract&#34;&gt;Abstract&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;There are &lt;strong&gt;two cultures in the use of statistical modeling&lt;/strong&gt; to reach conclusions from data. One assumes that the data are generated by a given &lt;strong&gt;stochastic data model&lt;/strong&gt;. The other uses &lt;strong&gt;algorithmic models&lt;/strong&gt; and treats the data mechanism as unknown. The statistical community has been committed to the almost exclusive use of data models. This commitment has led to irrelevant theory, questionable conclusions, and has kept statisticians from working on a large range of interesting current problems. Algorithmic modeling, both in theory and practice, has developed rapidly in fields outside statistics. It can be used both on large complex data sets and as a more accurate and informative alternative to data modeling on smaller data sets. &lt;strong&gt;If our goal as a field is to use data to solve problems, then we need to move away from exclusive dependence on data models and adopt a more diverse set of tools.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+	</channel>
 </rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Agents on HuSig</title>
+		<link>https://husig.ai/tags/agents/</link>
+		<description>Recent content in Agents on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 23 Sep 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/agents/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Human review is a feature, not a cost</title>
+				<link>https://husig.ai/posts/human-review-is-a-feature/</link>
+				<pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/human-review-is-a-feature/</guid>
+				<description>&lt;p&gt;Every agent we build ends with a person: a message is drafted, a person approves it; a lead is scored, a person decides whether to call; a number is computed, a person signs it off. People sometimes ask whether that defeats the point of automation.&lt;/p&gt;&#xA;&lt;p&gt;It does the opposite. The review step is what makes the automation safe to use, and it is where the system learns.&lt;/p&gt;&#xA;&lt;h2 id=&#34;why-keep-a-person&#34;&gt;Why keep a person&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Accountability.&lt;/strong&gt; A customer who gets a wrong message wants to know who sent it. &amp;ldquo;The model&amp;rdquo; is not an answer.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rare cases.&lt;/strong&gt; Agents handle the common case well and the rare case badly. A person spots the rare case in seconds.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Trust.&lt;/strong&gt; Teams adopt tools they can overrule. They quietly work around tools they cannot.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;design-the-review-to-be-fast&#34;&gt;Design the review to be fast&lt;/h2&gt;&#xA;&lt;p&gt;A review step that takes as long as doing the work by hand will be skipped. Make it quick:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

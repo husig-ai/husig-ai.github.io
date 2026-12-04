@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Rlhf on HuSig</title>
+		<link>https://husig.ai/tags/rlhf/</link>
+		<description>Recent content in Rlhf on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/rlhf/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>RLHF data: what good looks like</title>
+				<link>https://husig.ai/posts/rlhf-data-what-good-looks-like/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/rlhf-data-what-good-looks-like/</guid>
+				<description>&lt;p&gt;Reinforcement learning from human feedback (RLHF) teaches a model what people consider a good answer. The model produces two or more answers, a person says which is better, and the model is trained toward the preferred one. The idea is simple. The data is where it goes right or wrong.&lt;/p&gt;&#xA;&lt;p&gt;This is what we look for in RLHF and evaluation data, and how we try to produce it.&lt;/p&gt;&#xA;&lt;h2 id=&#34;a-preference-without-a-reason-is-half-a-label&#34;&gt;A preference without a reason is half a label&lt;/h2&gt;&#xA;&lt;p&gt;A ranking says &lt;em&gt;which&lt;/em&gt; answer is better. It does not say &lt;em&gt;why&lt;/em&gt;. Without the why:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

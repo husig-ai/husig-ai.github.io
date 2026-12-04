@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Agentic Workflows on Husig.ai</title>
-    <link>https://husig.ai/tags/agentic-workflows/</link>
-    <description>Recent content in Agentic Workflows on Husig.ai</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 16 Jan 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://husig.ai/tags/agentic-workflows/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Our Key Takeaways from AIConf 2026</title>
-      <link>https://husig.ai/posts/aiconf-2026-key-takeaways/</link>
-      <pubDate>Fri, 16 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/aiconf-2026-key-takeaways/</guid>
-      <description>Starting Our 2026 with AI Conference Last week, the HuSig.ai team had the privilege of attending AI Conf 2026: AI in Action, dubbed as Nepal&amp;rsquo;s first major AI conference, held on January 10 and 11, 2026, organized by Web Weekend Kathmandu (wwktm). The event brought together artificial intelligence practitioners, global researchers, and business leaders with engineers, designers, and AI builders from Nepal to share practical insights on building, deploying, securing, and evaluating AI in real products and systems.</description>
-    </item>
-    <item>
-      <title>What Actually Matters in AI for 2026: A Reality Check for Businesses</title>
-      <link>https://husig.ai/posts/ai-business-trends-2026-reality-check/</link>
-      <pubDate>Mon, 29 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://husig.ai/posts/ai-business-trends-2026-reality-check/</guid>
-      <description>At Husig.ai, we spend our days in the trenches of digital transformation—navigating messy spreadsheets, legacy databases, and the manual processes that keep businesses running. We’re often asked if we’re building the next &amp;ldquo;world-changing&amp;rdquo; super-intelligence.&#xA;Our answer? No. We’re building tools that help you finish your work by 5 PM.&#xA;However, to build for today, we have to keep an eye on where the giants are heading. We recently analyzed the 2026 outlooks from Microsoft and Google Cloud.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Agentic Workflows on HuSig</title>
+		<link>https://husig.ai/tags/agentic-workflows/</link>
+		<description>Recent content in Agentic Workflows on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 16 Jan 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/agentic-workflows/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Our Key Takeaways from AIConf 2026</title>
+				<link>https://husig.ai/posts/aiconf-2026-key-takeaways/</link>
+				<pubDate>Fri, 16 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/aiconf-2026-key-takeaways/</guid>
+				<description>&lt;h2 id=&#34;starting-our-2026-with-ai-conference&#34;&gt;Starting Our 2026 with AI Conference&lt;/h2&gt;&#xA;&lt;p&gt;Last week, the &lt;a href=&#34;http://husig.ai&#34;&gt;HuSig.ai&lt;/a&gt; team had the privilege of attending &lt;strong&gt;AI Conf 2026: AI in Action&lt;/strong&gt;, dubbed as Nepal&amp;rsquo;s first major AI conference, held on January 10 and 11, 2026, organized by Web Weekend Kathmandu (wwktm). The event brought together artificial intelligence practitioners, global researchers, and business leaders with engineers, designers, and AI builders from Nepal to share practical insights on building, deploying, securing, and evaluating AI in real products and systems.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>What Actually Matters in AI for 2026: A Reality Check for Businesses</title>
+				<link>https://husig.ai/posts/ai-business-trends-2026-reality-check/</link>
+				<pubDate>Mon, 29 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/ai-business-trends-2026-reality-check/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;../../images/blog/ai_2026.png&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; /&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;At &lt;a href=&#34;https://husig.ai/&#34;&gt;Husig.ai&lt;/a&gt;, we spend our days in the trenches of digital transformation—navigating messy spreadsheets, legacy databases, and the manual processes that keep businesses running. We’re often asked if we’re building the next &amp;ldquo;world-changing&amp;rdquo; super-intelligence.&lt;/p&gt;&#xA;&lt;p&gt;Our answer? &lt;strong&gt;No.&lt;/strong&gt; We’re building tools that help you finish your work by 5 PM.&lt;/p&gt;&#xA;&lt;p&gt;However, to build for today, we have to keep an eye on where the giants are heading. We recently analyzed the 2026 outlooks from &lt;a href=&#34;https://news.microsoft.com/source/features/ai/whats-next-in-ai-7-trends-to-watch-in-2026/&#34;&gt;Microsoft&lt;/a&gt; and &lt;a href=&#34;https://blog.google/products/google-cloud/ai-business-trends-report-2026/&#34;&gt;Google Cloud&lt;/a&gt;. While they use big words like &amp;ldquo;Agentic Workflows&amp;rdquo; and &amp;ldquo;Repository Intelligence,&amp;rdquo; the underlying message is clear: &lt;strong&gt;2026 is the year AI stops being a &amp;ldquo;cool tool&amp;rdquo; and starts being a &amp;ldquo;coworker.&amp;rdquo;&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

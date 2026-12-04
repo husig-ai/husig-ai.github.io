@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Founders on HuSig</title>
+		<link>https://husig.ai/tags/founders/</link>
+		<description>Recent content in Founders on HuSig</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 13 May 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://husig.ai/tags/founders/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Before you hire a data person, answer these five questions</title>
+				<link>https://husig.ai/posts/before-you-hire-a-data-person/</link>
+				<pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/before-you-hire-a-data-person/</guid>
+				<description>&lt;p&gt;The first data hire often goes wrong for a simple reason: nobody could say what the person was for. They arrive, find the data scattered across tools, spend months building pipes, and leave before anyone sees a result.&lt;/p&gt;&#xA;&lt;p&gt;Answer these five questions before you write the job post.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-what-decision-will-this-person-change&#34;&gt;1. What decision will this person change?&lt;/h2&gt;&#xA;&lt;p&gt;Not &amp;ldquo;use our data better&amp;rdquo;. A decision: which channel gets next month&amp;rsquo;s budget, which customers get a call, which product to stop selling. If you cannot name one, the role is not ready.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The data you already have is enough to start</title>
+				<link>https://husig.ai/posts/the-data-you-have-is-enough/</link>
+				<pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>https://husig.ai/posts/the-data-you-have-is-enough/</guid>
+				<description>&lt;p&gt;A common reason teams give for not looking at their data: &amp;ldquo;We need to clean it up first.&amp;rdquo; Or: &amp;ldquo;We should hire a data person.&amp;rdquo; Or: &amp;ldquo;Once the warehouse is set up.&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;All three are reasonable, and all three delay the question that matters: where is the business losing money that the data already shows?&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-you-need-to-start&#34;&gt;What you need to start&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Orders or bookings&lt;/strong&gt; with a timestamp, an amount and a customer.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Sends&lt;/strong&gt; from your email or messaging tool, with opens and clicks if you have them.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Signups&lt;/strong&gt; with the channel they came from.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;That is usually enough. These exports live in tools you already pay for: your shop, your CRM, your email platform. None of them needs a warehouse to download.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
