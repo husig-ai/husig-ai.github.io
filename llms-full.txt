@@ -53,11 +53,10 @@ Engineers who join your team, in your repo and your standups, for as long as you
 - Research (Published): Technical write-ups of methods we use, from optimal transport to vision models and LiDAR annotation.
 
 ## Platforms and tools HuSig works in (tools, not partnerships)
-- Models: Claude, OpenAI, Gemini, Mistral, Llama, Hugging Face, DeepSeek, Ollama, vLLM, OpenRouter
-- LLM apps and agents: LangChain, LangGraph, CrewAI, n8n, MCP, Qdrant, pgvector, FastAPI, Bedrock
-- Data: Snowflake, Databricks, dbt, Spark, Airflow, PostgreSQL, MongoDB, Supabase
-- ML and annotation: Python, PyTorch, Labelbox
-- Apps, cloud and delivery: Flutter, AWS, Google Cloud, Docker, Kubernetes, GitHub Actions
+- Models: Claude, OpenAI, Gemini, Llama, Hugging Face
+- LLM apps and agents: LangChain, LangGraph, MCP
+- Data and ML: Snowflake, Databricks, dbt, PyTorch, Labelbox
+- Apps and cloud: Flutter, AWS, Google Cloud, Docker, PostgreSQL
 
 ## Questions
 - Can you take a prototype we built with AI tools to production? Yes. We keep what works, fix access, secrets, personal data, tests, deploys and costs, and leave you with code your next engineer can run. How it works.
